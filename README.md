@@ -47,15 +47,12 @@ Written while learning C++ (day 3). First mini-project.
 
 ## Before the code
 
-Don't forget to connect the libraries and add double and char at the beginning. For those who don't understand, just paste this in front of the code:
-
-'#include <iostream>'
-'#include <cmath>'
+Don't forget to connect the libraries (iostream, cmath) and add double and char at the beginning. For those who don't understand, just paste this in front of the code.
 
 int main() {
     double number;
     char operation;
-
+    
 ## Code
 
     std::cout << "Число: ";
