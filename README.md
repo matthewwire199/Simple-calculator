@@ -49,8 +49,8 @@ Written while learning C++ (day 3). First mini-project.
 
 Don't forget to connect the libraries and add double and char at the beginning. For those who don't understand, just paste this in front of the code:
 
-#include <iostream>
-#include <cmath>
+'#include <iostream>'
+'#include <cmath>'
 
 int main() {
     double number;
