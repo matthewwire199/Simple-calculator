@@ -39,6 +39,7 @@ Or paste the code into any online C++ compiler and run it.
 - Remainder by zero is handled with an error message.
 - `0` to a non-positive power is reported as undefined.
 - Factorial is intended for non-negative integers only.
+- Enter a number first, then type `?` as the operation to see the list.
 
 ## About
 
